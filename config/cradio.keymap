@@ -13,9 +13,9 @@
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
-            require-prior-idle-ms = <100>;
-            tapping-term-ms = <160>;
+            flavor = "balanced";
+            require-prior-idle-ms = <175>;
+            tapping-term-ms = <170>;
             quick-tap-ms = <150>;
             bindings = <&kp>, <&kp>;
 
@@ -25,9 +25,9 @@
         hmr: home_row_mod_right {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
-            require-prior-idle-ms = <100>;
-            tapping-term-ms = <160>;
+            flavor = "balanced";
+            require-prior-idle-ms = <175>;
+            tapping-term-ms = <170>;
             quick-tap-ms = <150>;
             bindings = <&kp>, <&kp>;
 
